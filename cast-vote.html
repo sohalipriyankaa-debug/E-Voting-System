@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cast Your Vote | E-VOTE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="portal-body">
+
+<header class="portal-header">
+
+    <a href="index.html" class="login-logo">E-VOTE<span>.</span></a>
+
+    <nav class="portal-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="candidates.html">Candidates</a>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </nav>
+
+</header>
+
+<main class="cast-page">
+
+    <div class="cast-card">
+
+        <div class="cast-icon">🗳️</div>
+
+        <p class="welcome-label">FINAL VOTING STEP</p>
+
+        <h1>Review Your Vote</h1>
+
+        <p class="cast-description">
+            Please carefully review your selected candidate
+            before submitting your vote.
+        </p>
+
+        <div class="selected-candidate">
+
+            <p class="selected-label">YOUR SELECTED CANDIDATE</p>
+
+            <div class="selected-profile">
+                <div class="selected-avatar" id="selectedAvatar">?</div>
+
+                <div>
+                    <h2 id="selectedName">Loading...</h2>
+                    <p id="selectedParty"></p>
+                </div>
+            </div>
+
+            <div class="candidate-divider"></div>
+
+            <p class="final-warning">
+                ⚠ Please check your selection before confirmation.
+            </p>
+
+        </div>
+
+        <div class="cast-buttons">
+
+            <a href="candidates.html" class="change-button">
+                ← Change Selection
+            </a>
+
+            <button id="confirmVote" class="confirm-button">
+                Confirm My Vote →
+            </button>
+
+        </div>
+
+        <p id="voteMessage" class="vote-message"></p>
+
+        <div id="successBox" class="success-box" hidden>
+
+            <div class="success-check">✓</div>
+
+            <h2>Vote Submitted Successfully!</h2>
+
+            <p>
+                Your participation in this academic
+                voting simulation has been recorded.
+            </p>
+
+            <a href="dashboard.html" class="banner-button">
+                Return to Dashboard →
+            </a>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer class="portal-footer">
+    E-VOTE © 2026 | Educational Voting Simulation
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
